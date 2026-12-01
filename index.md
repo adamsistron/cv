@@ -1,6 +1,8 @@
 # Adam Joel Carrillo Cortés
 
-### _Data Solutions Consultant | Data Engineering | Data Scientist_
+### _Forward Deployed Engineer · Ingeniería de Datos · Analítica Avanzada · Automatización de Decisiones_
+
+**+15 años convirtiendo problemas de negocio en soluciones de datos en producción.**
 
 ---
 
@@ -8,154 +10,155 @@
 
 - **Teléfono**: [+34 643 71 54 94](tel:+34643715494)
 - **E-mail**: [adamcarrillocortes@gmail.com](mailto:adamcarrillocortes@gmail.com)
-- **LinkedIn**: [Adam Carrillo](https://www.linkedin.com/in/adamsistron)
-- **Credentials**:
-  - [Credential](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b)
-  - [YourAcclaim](https://www.youracclaim.com/users/adamjoel.carrillo/badges)
-  - [Platzi](https://platzi.com/@adamsistron/)
-  - [Todas](https://www.linkedin.com/in/adamsistron/details/certifications/)
+- **LinkedIn**: [linkedin.com/in/adamsistron](https://www.linkedin.com/in/adamsistron)
+- **Credenciales verificables**: [Credly](https://www.credly.com/users/adamjoel.carrillo) · [DS4A – Correlation One](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b) · [Platzi](https://platzi.com/@adamsistron/) · [Todas en LinkedIn](https://www.linkedin.com/in/adamsistron/details/certifications/)
 
 ---
 
 ## Perfil Profesional
 
-Ingeniero de Sistemas apasionado por los datos y las tecnologías de la información, con más de 14 años de experiencia (desde 2010) en el diseño, desarrollo e implementación de soluciones que impulsan la transformación digital a partir de los datos, convirtiéndolos en conocimiento accionable para generar valor en diversas industrias.
+Forward Deployed Engineer e Ingeniero de Sistemas con más de 15 años de experiencia (desde 2010) llevando soluciones de datos desde el problema de negocio hasta producción. Trabajo junto al cliente para entender su contexto, diseñar la solución y desplegarla de extremo a extremo: arquitectura e ingeniería de datos, analítica en tiempo real, modelos predictivos y automatización de decisiones.
 
-Poseo un sólido conocimiento en áreas como Business Intelligence, Data Engineering y Data Science, trabajando en ecosistemas híbridos y en la nube. Esta experiencia me ha permitido liderar equipos y proyectos de Big Data y Analytics en diferentes áreas de negocio, incluyendo refinación, comercialización y transporte de hidrocarburos, recuperación de cartera, detección de fraude, y gestión de incidentes de ciberseguridad, entre otros.
+He liderado equipos y proyectos de datos y analítica en sectores como la refinación, comercialización y transporte de hidrocarburos, la recuperación de cartera, la detección y prevención de fraude y la gestión de incidentes de ciberseguridad, en entornos on-premise, híbridos y cloud.
 
-## Detalles Personales
+Tengo mentalidad emprendedora y de producto: me motiva identificar oportunidades, validar rápido con prototipos y escalar lo que aporta valor.
 
-- **Fecha de Nacimiento**: March 6, 1988
-- **Idiomas**: Español (Nativo), English (Basic)
-- **Hobbies**: Proyectos personales, gastronomía, excursionismo, aprendizaje continuo, fútbol
+## Competencias Clave
 
----
-
-## Education
-
-- **Maestría en Ciencias de Datos y Analítica Avanzada**  
-  _Universidad Central de Venezuela_  
-  _2023 – Actualidad_
-
-- **Ingeniería en Sistemas**  
-  _Universidad Nacional Experimental Politécnica de la Fuerza Armada_  
-  _2005 – 2010_
-
----
-
-## Cursos y Certificaciones
-
-### **Certificaciones Internacionales**
-
-- **DS4A: Data Scientist for All** (2019) – CorrelationOne, Bogotá
-- **Certified in Big Data: Acquisition and Data Storage** (2020) – Coursera, Universitat Autònoma de Barcelona
-- **Tableau Desktop Specialist** (2019) – Tableau Software
-- **Big Data y Business Intelligence** – Universitat Autònoma de Barcelona
-- **Data, Machine Learning y AI** – Platzi
-
-### **SAS Training**
-
-Capacitación especializada en análisis y gestión de datos con SAS:
-
-- SAS Programming I & II
-- SAS Visual Analytics Advanced
-- Data Curation for SAS Data Science
-- SAS Fraud Management
-- SAS Data Management Tools and Applications
-
-### **Microsoft Learn**
-
-Capacitaciones en herramientas de Azure, incluyendo:
-
-- Azure Data Lake
-- Azure Blob Storage
-- Azure Data Factory
-- Azure Synapse Analytics
-- Azure Machine Learning
-- Azure Databricks
-- Power BI
-
-### **IBM**
-
-Capacitación especializada en e-business developer:
-
-- Applications E-Business
-- Application Development
-- Programming Fundamentals
-
----
-
-### Habilidades Técnicas
-
-#### Lenguajes de Programación
-
-SQL, Python, NoSQL, Shell, SAS, R, DAX, JavaScript y PHP.
-
-#### Herramientas y Soluciones
-
-Spark, Databricks, AWS S3, Azure Synapse Analytics, AWS Redshift, SAS Viya, SAS VDMML, Tableau, Power BI, SAS Visual Analytics, MongoDB, AWS Athena, Docker, Git, Elastic-Stack, KNIME, SAS Intelligent Decisioning, ClickHouse, SAS Fraud Management, Pentaho, Apache Hop, AWS CLI, Azure, SAS Open, Data Fabric
-
-### Habilidades Interpersonales
-
-Liderazgo de equipos, comunicación asertiva, resolución de conflictos, capacidad de negociación, gestión del cambio, toma de decisiones estratégicas, mentoría y desarrollo profesional, trabajo en equipo, planificación estratégica, flexibilidad y adaptación al cambio, habilidades de conciliación, análisis profundo y resolución de problemas complejos.
+- **Despliegue con cliente (Forward Deployed):** descubrimiento de necesidades, prototipado, pruebas de concepto y puesta en producción en el entorno del cliente.
+- **Arquitectura e ingeniería de datos:** data warehouses, pipelines de integración (ETL/ELT), modelado y gobernanza de datos.
+- **Analítica en tiempo real y alto rendimiento:** bases de datos columnares, vistas materializadas y optimización de consultas a gran escala.
+- **Ciencia de datos y machine learning:** modelos descriptivos y predictivos, detección de anomalías y análisis de texto (NLP).
+- **Automatización de decisiones y prevención de fraude:** motores de reglas, flujos de decisión e investigación de casos.
+- **Liderazgo y negocio:** dirección de equipos de datos, mentoría, negociación con stakeholders y gestión del cambio.
 
 ---
 
 ## Experiencia Profesional
 
-### **StrateBI**
+### StrateBI — Forward Deployed Engineer
 
-- **Posición:** Senior Data Engineer
-- **Duración:** _2024 – Actualidad_
-- **Funciones:**
-  - Proveer servicios de ingeniería de datos de manera independiente o en conjunto con otros departamentos, para diferentes cliente.
-  - Desarrollo de datawarehouse y soluciones de analítica descriptiva y avanzada.
+_2024 – Actualidad · Consultoría de datos y Business Intelligence_
 
-### **SAS Institute**
+- Me integro con los equipos de clientes de distintos sectores para convertir sus necesidades de negocio en soluciones de datos en producción, cubriendo el ciclo completo: descubrimiento, diseño, desarrollo, despliegue y acompañamiento.
+- Diseño e implanto data warehouses, pipelines de integración y soluciones de analítica descriptiva y avanzada.
+- Hago de enlace técnico entre el cliente y el equipo interno: traduzco requisitos en entregables, priorizo el trabajo y transfiero conocimiento para que el cliente gane autonomía.
 
-- **Posición:** Consultor Analítico
-- **Duración:** _2022 – 2024_
-- **Funciones:**
-  - Proveer servicios analíticos de manera independiente o en conjunto con otros departamentos.
-  - Desarrollo de aplicaciones estadísticas y analíticas, incluyendo implementaciones de soluciones SAS.
+### SAS Institute — Consultor Analítico
 
-### **Refinancia, S.A.S.**
+_2022 – 2024 · Software de analítica_
 
-- **Posición:** Jefe de Ingeniería de Datos e Inteligencia de Negocios
-- **Duración:** _2021 – 2022_
-- **Funciones:**
-  - Liderar iniciativas de gobernanza de datos para garantizar calidad y disponibilidad.
-  - Implementación de proyectos en Microsoft Azure dentro del programa de transformación analítica.
-  - Diseñar y gestionar bases de datos para herramientas de decisión.
+- Implanté soluciones de la plataforma SAS en proyectos de cliente, de forma independiente o junto a otros departamentos.
+- Desarrollé aplicaciones estadísticas y analíticas a medida para responder a necesidades de negocio de los clientes.
 
-### **IT Novar, S.A.S. (SAS Partner)**
+### Refinancia, S.A.S. — Jefe de Ingeniería de Datos e Inteligencia de Negocios
 
-- **Posición:** Científico de Datos Senior
-- **Duración:** _2020 – 2021_
-- **Funciones:**
-  - Construcción de modelos predictivos para detección de fraude y puntos críticos.
-  - Implementación de modelos predictivos usando SAS Viya y sus herramientas asociadas.
+_2021 – 2022 · Recuperación de cartera_
 
-### **Digiware, S.A.S.**
+- Lideré el área de ingeniería de datos y BI, incluidas las iniciativas de gobernanza de datos para garantizar la calidad y disponibilidad de la información.
+- Implementé proyectos en Microsoft Azure dentro del programa de transformación analítica de la compañía.
+- Diseñé y gestioné las bases de datos que alimentan las herramientas de apoyo a la decisión.
 
-- **Posición:** Líder de I+D / Big Data y Analítica
-- **Duración:** _2016 – 2020_
-- **Funciones:**
-  - Gestión de plataformas de Big Data y Analítica.
-  - Desarrollo de modelos descriptivos y predictivos usando métodos estadísticos y machine learning.
+### IT Novar, S.A.S. (SAS Partner) — Científico de Datos Senior
 
-### **PDVSA (Petróleos de Venezuela, S.A.)**
+_2020 – 2021 · Prevención de fraude_
 
-- **Posición:** Líder de Inteligencia de Negocios
-- **Duración:** _2010 – 2015_
-- **Funciones:**
-  - Gestión de plataformas de analítica de negocios y Big Data.
-  - Creación de modelos descriptivos y detección de anomalías.
+- Desarrollé modelos predictivos para la detección de fraude y la identificación de puntos críticos.
+- Implanté y puse en producción esos modelos sobre SAS Viya y sus herramientas asociadas.
+
+### Digiware, S.A.S. — Líder de I+D, Big Data y Analítica
+
+_2016 – 2020 · Ciberseguridad_
+
+- Lideré la línea de I+D en Big Data y analítica y gestioné las plataformas de datos de la compañía.
+- Desarrollé modelos descriptivos y predictivos con métodos estadísticos y machine learning.
+
+### PDVSA (Petróleos de Venezuela, S.A.) — Líder de Inteligencia de Negocios
+
+_2010 – 2015 · Energía (hidrocarburos)_
+
+- Gestioné las plataformas de analítica de negocio y Big Data.
+- Construí modelos descriptivos y sistemas de detección de anomalías.
 
 ---
 
+## Formación Académica
+
+- **Maestría en Ciencias de Datos y Analítica Avanzada** — Universidad Central de Venezuela · _2023 – Actualidad_
+- **Ingeniería en Sistemas** — Universidad Nacional Experimental Politécnica de la Fuerza Armada · _2005 – 2010_
+
+---
+
+## Certificaciones y Formación Complementaria
+
+### Credenciales destacadas
+
+- **ClickHouse Certified Developer** — ClickHouse · Nivel avanzado · 2026 · [Verificar](https://www.credly.com/badges/6882d630-4759-4f37-9c19-1e485cc7a0e4)
+- **ClickHouse Database Professional** — ClickHouse · 2026 · [Verificar](https://www.credly.com/badges/0128d867-8881-4fa0-ae1f-868d10444ff7)
+- **SAS Intelligent Decisioning: Essentials** — SAS · 2025 · [Verificar](https://www.credly.com/badges/2726740f-8a5d-4078-9358-a611ae9c4b2e)
+- **SAS Fraud Management Administration** — SAS · 2024 · [Verificar](https://www.credly.com/badges/7c19f1c0-b78d-4e5c-ba2e-2fb629993f6f)
+- **SAS Viya and Python Integration Fundamentals** — SAS · 2022 · [Verificar](https://www.credly.com/badges/2d5eb84e-fd45-4702-85cf-2cd4a39548fd)
+- **DS4A: Data Science for All — Graduado con honores** — Correlation One · 375 horas · 2019 · [Verificar](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b)
+
+### Ingeniería de datos y analítica en tiempo real
+
+- **ClickHouse:** Certified Developer (2026), Database Professional (2026), Database Associate (2026), Analyzing Data with ClickHouse (2025), Materialized Views (2025), Inserting Data into ClickHouse (2024), Architecture (2024), Modeling Data for ClickHouse (2024), Getting Started with ClickHouse (2024)
+- **Certified in Big Data: Acquisition and Data Storage** — Coursera / Universitat Autònoma de Barcelona (2020)
+- **Big Data y Business Intelligence** — Universitat Autònoma de Barcelona
+- **SAS:** Data Management Tools and Applications (2020), Introduction to Data Curation for SAS Data Scientists (2020)
+- **Microsoft Learn (Azure):** Data Lake, Blob Storage, Data Factory, Synapse Analytics, Databricks
+
+### Ciencia de datos y machine learning
+
+- **DS4A: Data Science for All — Graduado con honores** — Correlation One, Bogotá (2019)
+- **SAS:** Interactive Machine Learning in SAS Viya (2024), SAS Viya and Python Integration Fundamentals (2022), Applied Analytics Using SAS Enterprise Miner (2022), Introduction to Statistical Concepts (2020)
+- **Microsoft Learn:** Azure Machine Learning
+- **Platzi:** Data, Machine Learning y AI
+
+### Automatización de decisiones, fraude e investigación
+
+- **SAS Intelligent Decisioning:** Essentials (2025)
+- **SAS Visual Investigator:** Building an Interface (2024), Analysis and Investigation (2024)
+- **SAS Fraud Management:** Administration (2024), Overview (2024), Using SAS Rules Studio (2020), Using Manager's Workbench (2020)
+
+### Visualización y Business Intelligence
+
+- **Tableau Desktop Specialist** — Tableau (2019)
+- **SAS:** Visual Analytics 2 for SAS Viya: Advanced (2020), Visual Analytics 1 for SAS Viya: Basics (2020), Data Literacy Essentials (2022)
+- **Microsoft Learn:** Power BI
+
+### Programación
+
+- **SAS:** Programming 1: Essentials (2020), Programming 2: Data Manipulation Techniques (2020), SQL 1: Essentials (2020), Macro Language 1: Essentials (2022), SAS Viya Overview (2022)
+- **IBM:** Applications E-Business, Application Development, Programming Fundamentals
+
+---
+
+## Habilidades Técnicas
+
+- **Lenguajes:** SQL, Python, SAS, R, Shell, DAX, JavaScript, PHP, NoSQL
+- **Ingeniería e integración de datos:** Spark, Databricks, Apache Hop, Pentaho, KNIME, Data Fabric
+- **Bases de datos y analítica en tiempo real:** ClickHouse, AWS Redshift, Azure Synapse Analytics, MongoDB, Elastic Stack
+- **Cloud y DevOps:** AWS (S3, Athena, CLI), Microsoft Azure, Docker, Git
+- **Ciencia de datos y machine learning:** SAS Viya, SAS VDMML, SAS Open, Python (Pandas, NumPy, scikit-learn)
+- **Automatización de decisiones y fraude:** SAS Intelligent Decisioning, SAS Fraud Management, SAS Visual Investigator
+- **Visualización y BI:** Power BI, Tableau, SAS Visual Analytics
+
+## Habilidades Interpersonales
+
+Liderazgo de equipos, mentoría y desarrollo profesional, comunicación asertiva con perfiles técnicos y de negocio, negociación y conciliación, gestión del cambio, planificación y toma de decisiones estratégicas, resolución de problemas complejos, trabajo en equipo y adaptabilidad.
+
+---
+
+## Idiomas
+
+- **Español:** nativo
+- **Inglés:** básico
+
+## Intereses
+
+Proyectos personales y emprendimiento, aprendizaje continuo, gastronomía, excursionismo y fútbol.
+
 ## Referencias
 
-- **Ing. Gabriela Gil**, [+34 642 37 13 20](tel:+34642371320), [gabrielagilfermin@gmail.com](mailto:gabrielagilfermin@gmail.com)
-- **Lic. Misael Ferrer**, [+34 617 99 62 53](tel:+34617996253), [misaelferrer@gmail.com](mailto:misaelferrer@gmail.com)
-- **Lic. Migdalis Mago**, [+34 604 95 26 35](tel:+34604952635), [migdalis.mago@gmail.com](mailto:migdalis.mago@gmail.com)
+Disponibles a petición.
