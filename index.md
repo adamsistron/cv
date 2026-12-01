@@ -8,6 +8,7 @@
 
 ## Contacto
 
+- **Ubicación**: España
 - **Teléfono**: [+34 643 71 54 94](tel:+34643715494)
 - **E-mail**: [adamcarrillocortes@gmail.com](mailto:adamcarrillocortes@gmail.com)
 - **LinkedIn**: [linkedin.com/in/adamsistron](https://www.linkedin.com/in/adamsistron)
@@ -19,7 +20,7 @@
 
 Forward Deployed Engineer e Ingeniero de Sistemas con más de 15 años de experiencia (desde 2010) llevando soluciones de datos desde el problema de negocio hasta producción. Trabajo junto al cliente para entender su contexto, diseñar la solución y desplegarla de extremo a extremo: arquitectura e ingeniería de datos, analítica en tiempo real, modelos predictivos y automatización de decisiones.
 
-He liderado equipos y proyectos de datos y analítica en sectores como la refinación, comercialización y transporte de hidrocarburos, la recuperación de cartera, la detección y prevención de fraude y la gestión de incidentes de ciberseguridad, en entornos on-premise, híbridos y cloud.
+He liderado equipos y proyectos de datos y analítica en sectores como banca, prevención de fraude, energía (refinación, comercialización y transporte de hidrocarburos), recuperación de cartera, ciberseguridad, telecomunicaciones, manufactura, turismo y retail, en entornos on-premise, híbridos y cloud. He participado en proyectos nacionales e internacionales en Venezuela, Colombia, Ecuador, Perú, Panamá, Chile y España.
 
 Tengo mentalidad emprendedora y de producto: me motiva identificar oportunidades, validar rápido con prototipos y escalar lo que aporta valor.
 
@@ -39,7 +40,7 @@ Tengo mentalidad emprendedora y de producto: me motiva identificar oportunidades
 
 ### StrateBI — Forward Deployed Engineer
 
-_2024 – Actualidad · Consultoría de datos y Business Intelligence_
+_2024 – Actualidad · Madrid (remoto) · Consultoría de datos y Business Intelligence_
 
 - Me integro con los equipos de clientes de distintos sectores para convertir sus necesidades de negocio en soluciones de datos en producción, cubriendo el ciclo completo: descubrimiento, diseño, desarrollo, despliegue y acompañamiento.
 - Diseño e implanto data warehouses, pipelines de integración y soluciones de analítica descriptiva y avanzada.
@@ -47,14 +48,14 @@ _2024 – Actualidad · Consultoría de datos y Business Intelligence_
 
 ### SAS Institute — Consultor Analítico
 
-_2022 – 2024 · Software de analítica_
+_2022 – 2024 · Bogotá, Colombia · Software de analítica_
 
 - Implanté soluciones de la plataforma SAS en proyectos de cliente, de forma independiente o junto a otros departamentos.
 - Desarrollé aplicaciones estadísticas y analíticas a medida para responder a necesidades de negocio de los clientes.
 
 ### Refinancia, S.A.S. — Jefe de Ingeniería de Datos e Inteligencia de Negocios
 
-_2021 – 2022 · Recuperación de cartera_
+_2021 – 2022 · Bogotá, Colombia · Recuperación de cartera_
 
 - Lideré el área de ingeniería de datos y BI, incluidas las iniciativas de gobernanza de datos para garantizar la calidad y disponibilidad de la información.
 - Implementé proyectos en Microsoft Azure dentro del programa de transformación analítica de la compañía.
@@ -62,24 +63,33 @@ _2021 – 2022 · Recuperación de cartera_
 
 ### IT Novar, S.A.S. (SAS Partner) — Científico de Datos Senior
 
-_2020 – 2021 · Prevención de fraude_
+_2020 – 2021 · Bogotá, Colombia (remoto) · Prevención de fraude_
 
-- Desarrollé modelos predictivos para la detección de fraude y la identificación de puntos críticos.
-- Implanté y puse en producción esos modelos sobre SAS Viya y sus herramientas asociadas.
+- Desarrollé modelos predictivos para la detección de fraude en originación, adquirencia y fraude interno, y para la identificación de puntos críticos.
+- Implanté y puse en producción esos modelos con SAS Viya y sus herramientas asociadas, cubriendo todas las etapas del proyecto.
 
 ### Digiware, S.A.S. — Líder de I+D, Big Data y Analítica
 
-_2016 – 2020 · Ciberseguridad_
+_2016 – 2020 · Bogotá, Colombia · Ciberseguridad (SOC)_
 
+- Progresión interna: SOC Analyst Senior (2016) → SOC Data Scientist (2017–2020) → Líder de I+D (2019–2020).
 - Lideré la línea de I+D en Big Data y analítica y gestioné las plataformas de datos de la compañía.
 - Desarrollé modelos descriptivos y predictivos con métodos estadísticos y machine learning.
 
 ### PDVSA (Petróleos de Venezuela, S.A.) — Líder de Inteligencia de Negocios
 
-_2010 – 2015 · Energía (hidrocarburos)_
+_2010 – 2015 · Caracas, Venezuela · Energía (hidrocarburos)_
 
-- Gestioné las plataformas de analítica de negocio y Big Data.
-- Construí modelos descriptivos y sistemas de detección de anomalías.
+- Progresión interna: Desarrollador de aplicaciones (2010–2011) → Consultor de BI (2012–2013) → Líder de BI (2013–2015).
+- Implanté Pentaho como plataforma de BI en las distintas áreas del negocio y lideré proyectos de reporting, análisis y cuadros de mando.
+- Gestioné las plataformas de analítica de negocio y Big Data, y construí modelos descriptivos y sistemas de detección de anomalías.
+- Desarrollé el sistema de laboratorio con consulta integrada de bases de datos Oracle, PostgreSQL y MySQL, y migré los datos a PostgreSQL.
+
+### Ministerio del Poder Popular para la Educación (Venezuela) — Desarrollador de aplicaciones (autónomo)
+
+_2011 – 2012 · Caracas, Venezuela_
+
+- Diseñé y desarrollé REÚNE, el Registro Único Nacional Escolar de planteles, personal y estudiantes de educación inicial a media a nivel nacional.
 
 ---
 
@@ -153,7 +163,7 @@ _2010 – 2015 · Energía (hidrocarburos)_
 
 - **Lenguajes:** SQL, Python, SAS, R, Shell, DAX, JavaScript, PHP, NoSQL
 - **Ingeniería e integración de datos:** Spark, Databricks, Apache Hop, Pentaho, KNIME, Data Fabric
-- **Bases de datos y analítica en tiempo real:** ClickHouse, AWS Redshift, Azure Synapse Analytics, MongoDB, Elastic Stack
+- **Bases de datos y analítica en tiempo real:** ClickHouse, PostgreSQL, Oracle, SQL Server, MySQL, AWS Redshift, Azure Synapse Analytics, MongoDB, Elastic Stack
 - **Cloud y DevOps:** AWS (S3, Athena, CLI), Microsoft Azure, Google Cloud, Docker, Git
 - **Metodologías y gestión:** Scrum (Scrum Master, Product Owner y Developer), gestión de proyectos
 - **Ciencia de datos y machine learning:** SAS Viya, SAS VDMML, SAS Open, Python (Pandas, NumPy, scikit-learn)
