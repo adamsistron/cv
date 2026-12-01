@@ -10,7 +10,7 @@
 
 - **Teléfono**: [+34 643 71 54 94](tel:+34643715494)
 - **E-mail**: [adamcarrillocortes@gmail.com](mailto:adamcarrillocortes@gmail.com)
-- **LinkedIn**: [linkedin.com/in/adamsistron](https://www.linkedin.com/in/adamsistron)
+- **LinkedIn**: [linkedin.com/in/adam](https://www.linkedin.com/in/adamsistron)
 - **Credenciales verificables**: [Credly](https://www.credly.com/users/adamjoel.carrillo) · [DS4A – Correlation One](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b) · [Platzi](https://platzi.com/@adamsistron/) · [Todas en LinkedIn](https://www.linkedin.com/in/adamsistron/details/certifications/)
 
 ---
@@ -30,6 +30,7 @@ Tengo mentalidad emprendedora y de producto: me motiva identificar oportunidades
 - **Analítica en tiempo real y alto rendimiento:** bases de datos columnares, vistas materializadas y optimización de consultas a gran escala.
 - **Ciencia de datos y machine learning:** modelos descriptivos y predictivos, detección de anomalías y análisis de texto (NLP).
 - **Automatización de decisiones y prevención de fraude:** motores de reglas, flujos de decisión e investigación de casos.
+- **Business Intelligence y visualización:** cuadros de mando, análisis visual y comunicación de resultados con datos para la toma de decisiones.
 - **Liderazgo y negocio:** dirección de equipos de datos, mentoría, negociación con stakeholders y gestión del cambio.
 
 ---
@@ -98,6 +99,7 @@ _2010 – 2015 · Energía (hidrocarburos)_
 - **SAS Intelligent Decisioning: Essentials** — SAS · 2025 · [Verificar](https://www.credly.com/badges/2726740f-8a5d-4078-9358-a611ae9c4b2e)
 - **SAS Fraud Management Administration** — SAS · 2024 · [Verificar](https://www.credly.com/badges/7c19f1c0-b78d-4e5c-ba2e-2fb629993f6f)
 - **SAS Viya and Python Integration Fundamentals** — SAS · 2022 · [Verificar](https://www.credly.com/badges/2d5eb84e-fd45-4702-85cf-2cd4a39548fd)
+- **Tableau Desktop Specialist** — Tableau · 2019 · [Verificar](https://www.credly.com/badges/092fcaad-46e4-4e6a-a3dd-ce2987d79fdc)
 - **DS4A: Data Science for All — Graduado con honores** — Correlation One · 375 horas · 2019 · [Verificar](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b)
 
 ### Ingeniería de datos y analítica en tiempo real
