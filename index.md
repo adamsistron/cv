@@ -10,7 +10,7 @@
 
 - **Teléfono**: [+34 643 71 54 94](tel:+34643715494)
 - **E-mail**: [adamcarrillocortes@gmail.com](mailto:adamcarrillocortes@gmail.com)
-- **LinkedIn**: [linkedin.com/in/adam](https://www.linkedin.com/in/adamsistron)
+- **LinkedIn**: [linkedin.com/in/adamsistron](https://www.linkedin.com/in/adamsistron)
 - **Credenciales verificables**: [Credly](https://www.credly.com/users/adamjoel.carrillo) · [DS4A – Correlation One](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b) · [Platzi](https://platzi.com/@adamsistron/) · [Todas en LinkedIn](https://www.linkedin.com/in/adamsistron/details/certifications/)
 
 ---
@@ -25,7 +25,7 @@ Tengo mentalidad emprendedora y de producto: me motiva identificar oportunidades
 
 ## Competencias Clave
 
-- **Despliegue con cliente (Forward Deployed):** descubrimiento de necesidades, prototipado, pruebas de concepto y puesta en producción en el entorno del cliente.
+- **Despliegue con cliente (Forward Deployed):** descubrimiento de necesidades, prototipado, pruebas de concepto y entrega ágil con Scrum hasta la puesta en producción en el entorno del cliente.
 - **Arquitectura e ingeniería de datos:** data warehouses, pipelines de integración (ETL/ELT), modelado y gobernanza de datos.
 - **Analítica en tiempo real y alto rendimiento:** bases de datos columnares, vistas materializadas y optimización de consultas a gran escala.
 - **Ciencia de datos y machine learning:** modelos descriptivos y predictivos, detección de anomalías y análisis de texto (NLP).
@@ -99,6 +99,7 @@ _2010 – 2015 · Energía (hidrocarburos)_
 - **SAS Intelligent Decisioning: Essentials** — SAS · 2025 · [Verificar](https://www.credly.com/badges/2726740f-8a5d-4078-9358-a611ae9c4b2e)
 - **SAS Fraud Management Administration** — SAS · 2024 · [Verificar](https://www.credly.com/badges/7c19f1c0-b78d-4e5c-ba2e-2fb629993f6f)
 - **SAS Viya and Python Integration Fundamentals** — SAS · 2022 · [Verificar](https://www.credly.com/badges/2d5eb84e-fd45-4702-85cf-2cd4a39548fd)
+- **Scrum Practitioner (Scrum Master · Product Owner · Developer)** — CertMind · 2025 · [Verificar](https://certmind.org/platform/public/index.php/badgeUser/1387be10-1c64-4e3e-8b35-68fb257af964)
 - **Tableau Desktop Specialist** — Tableau · 2019 · [Verificar](https://www.credly.com/badges/092fcaad-46e4-4e6a-a3dd-ce2987d79fdc)
 - **DS4A: Data Science for All — Graduado con honores** — Correlation One · 375 horas · 2019 · [Verificar](https://www.credential.net/723a4314-f805-4cc5-b8b0-77b4825f553b)
 
@@ -109,13 +110,17 @@ _2010 – 2015 · Energía (hidrocarburos)_
 - **Big Data y Business Intelligence** — Universitat Autònoma de Barcelona
 - **SAS:** Data Management Tools and Applications (2020), Introduction to Data Curation for SAS Data Scientists (2020)
 - **Microsoft Learn (Azure):** Data Lake, Blob Storage, Data Factory, Synapse Analytics, Databricks
+- **Google Cloud Fundamentals: Core Infrastructure** — Google Cloud (2026) · [Verificar](https://partner.skills.google/public_profiles/37791b23-e13f-4a1f-8a78-8f4282f6c510/badges/22705486)
+- **Platzi:** Automatizaciones con n8n (2026), Docker: Fundamentos (2024), Big Data en AWS (2019), Ingeniería de Datos con Python (2018)
 
 ### Ciencia de datos y machine learning
 
 - **DS4A: Data Science for All — Graduado con honores** — Correlation One, Bogotá (2019)
 - **SAS:** Interactive Machine Learning in SAS Viya (2024), SAS Viya and Python Integration Fundamentals (2022), Applied Analytics Using SAS Enterprise Miner (2022), Introduction to Statistical Concepts (2020)
+- **Coursera:** Machine Learning With Big Data (2020), Data Analysis with Python (2020)
+- **Análisis de datos para el monitoreo y mejora de procesos** — Pontificia Universidad Javeriana (2020)
 - **Microsoft Learn:** Azure Machine Learning
-- **Platzi:** Data, Machine Learning y AI
+- **Platzi:** rutas completas Data e Inteligencia Artificial e Inteligencia Artificial y Machine Learning (2020)
 
 ### Automatización de decisiones, fraude e investigación
 
@@ -128,11 +133,19 @@ _2010 – 2015 · Energía (hidrocarburos)_
 - **Tableau Desktop Specialist** — Tableau (2019)
 - **SAS:** Visual Analytics 2 for SAS Viya: Advanced (2020), Visual Analytics 1 for SAS Viya: Basics (2020), Data Literacy Essentials (2022)
 - **Microsoft Learn:** Power BI
+- **Udemy:** Power BI – Análisis de datos con Business Intelligence (2019)
+- **Platzi:** Visualización de Datos para BI (2026), Visualización de Datos y Storytelling (2026), Tableau: Visualización de Datos y Storytelling para Negocios (2024), Introducción a Business Intelligence con Power BI (2019)
+
+### Agilidad, gestión y emprendimiento
+
+- **Scrum Practitioner** — CertMind · 2025 (vigente hasta 2028) · Reúne las certificaciones de Scrum Master, Product Owner y Developer · [Verificar](https://certmind.org/platform/public/index.php/badgeUser/1387be10-1c64-4e3e-8b35-68fb257af964)
+- **CertMind:** [Scrum Master](https://certmind.org/platform/public/badgeUser/eff1a8f5-c09c-43c7-8d74-19f3f6e3deb9) (2025), [Scrum Product Owner](https://certmind.org/platform/public/index.php/badgeUser/9ca234fb-87ad-4e58-9b1c-ae1813ef97a7) (2025), [Scrum Developer](https://certmind.org/platform/public/badgeUser/54ccb065-eeb5-4f6b-9bda-1200cf834348) (2025), [Scrum Fundamentals](https://certmind.org/platform/public/index.php/badgeUser/dbe6a755-b712-46d3-a3c8-d650d9c7db5b) (2025)
+- **Platzi:** Fundamentos de Project Management (2025), Engineering Management (2023), Tecnología para Gerentes y Directores (2022), Historia de la Innovación y el Emprendimiento (2021), Business Model Canvas (2018), Introducción a la Creación de Empresas y Startups (2018)
 
 ### Programación
 
 - **SAS:** Programming 1: Essentials (2020), Programming 2: Data Manipulation Techniques (2020), SQL 1: Essentials (2020), Macro Language 1: Essentials (2022), SAS Viya Overview (2022)
-- **IBM:** Applications E-Business, Application Development, Programming Fundamentals
+- **IBM:** Applications E-Business, Application Development, Programming Fundamentals (2007)
 
 ---
 
@@ -141,7 +154,8 @@ _2010 – 2015 · Energía (hidrocarburos)_
 - **Lenguajes:** SQL, Python, SAS, R, Shell, DAX, JavaScript, PHP, NoSQL
 - **Ingeniería e integración de datos:** Spark, Databricks, Apache Hop, Pentaho, KNIME, Data Fabric
 - **Bases de datos y analítica en tiempo real:** ClickHouse, AWS Redshift, Azure Synapse Analytics, MongoDB, Elastic Stack
-- **Cloud y DevOps:** AWS (S3, Athena, CLI), Microsoft Azure, Docker, Git
+- **Cloud y DevOps:** AWS (S3, Athena, CLI), Microsoft Azure, Google Cloud, Docker, Git
+- **Metodologías y gestión:** Scrum (Scrum Master, Product Owner y Developer), gestión de proyectos
 - **Ciencia de datos y machine learning:** SAS Viya, SAS VDMML, SAS Open, Python (Pandas, NumPy, scikit-learn)
 - **Automatización de decisiones y fraude:** SAS Intelligent Decisioning, SAS Fraud Management, SAS Visual Investigator
 - **Visualización y BI:** Power BI, Tableau, SAS Visual Analytics
@@ -155,7 +169,7 @@ Liderazgo de equipos, mentoría y desarrollo profesional, comunicación asertiva
 ## Idiomas
 
 - **Español:** nativo
-- **Inglés:** básico
+- **Inglés:** básico (A2)
 
 ## Intereses
 
